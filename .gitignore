@@ -1,0 +1,15 @@
+# Python virtual environment
+venv/
+
+# Large DREAMER dataset
+dataset/DREAMER/DREAMER.mat
+
+# Large extracted features file
+results/eeg_features.csv
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Local secrets
+.streamlit/secrets.toml
